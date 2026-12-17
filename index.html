@@ -12,8 +12,7 @@
    PICTURE: real steaming footage of the dumplings, big, inside a soft steamer-round frame
    COLOUR and TYPE: brand maroon + rice-paper cream + bamboo gold; Noto Serif TC headings like the shop banner, Noto Sans TC body
    LAYOUT: Fujiya-style brand site — nav, new-item strip, full-bleed hero with wave, message, 3 catch lines with marks, features, menu cards, link blocks, footer */
-:root{color-scheme:light dark;--bg:light-dark(#fbf4e8,#1a0b0d);--paper:light-dark(#fffaf1,#25110f);--ink:light-dark(#3a1d18,#f6e9d6);--soft:light-dark(#7a5a4e,#c9b29c);--red:light-dark(#6e0e16,#d9545c);--deep:#5a0a11;--gold:light-dark(#b9812c,#e2b062);--line:light-dark(#e8d8bf,#3c211c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#faf5ec;--paper:#fffdf8;--cream2:#f3eadb;--ink:#3a1d18;--soft:#7a5a4e;--red:#7a1520;--deep:#5a0a11;--gold:#a8742a;--line:#e6d9c3}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
@@ -50,10 +49,10 @@ a{color:inherit}
 .nav .cta:hover{background:var(--deep)}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;color:var(--red);font-size:26px;cursor:pointer}
 @media(max-width:860px){.burger{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:12px max(5vw,16px) 20px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav a{padding:14px 12px;font-size:17px}}
-.new{background:var(--deep);color:#fbeedb;overflow:hidden;white-space:nowrap}
+.new{background:var(--cream2);color:var(--ink);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap}
 .new a{text-decoration:none;display:block}
 .tick{display:inline-flex;gap:48px;padding:10px 0;animation:tk 28s linear infinite;font-size:15px}
-.tick b{color:#f1c070;font-weight:700;margin-right:8px}
+.tick b{color:var(--red);font-weight:700;margin-right:8px}
 @keyframes tk{to{transform:translateX(-50%)}}
 </style>
 <header class="hd">
@@ -68,15 +67,16 @@ a{color:inherit}
 <div class="new"><a href="#set"><div class="tick" id="tick"><span><b>NEW</b>百元經濟推薦　鮮肉湯包＋銷魂酸辣湯 100 元</span><span><b>滿肉</b>餡料增加 20%，一口爆汁</span><span><b>首創</b>門市自動湯包生產系統</span><span><b>加盟</b>攤車店型 19.8 萬起</span></div></a></div>
 
 <style>
-.hero{position:relative;background:var(--deep);color:#fbeedb;overflow:hidden}
-.hero video{width:100%;height:min(82vh,760px);object-fit:cover;opacity:.78}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 30% 55%,rgba(60,4,10,.15),rgba(60,4,10,.7))}
+.hero{position:relative;background:var(--bg);color:var(--ink);overflow:hidden}
+.hero video{width:100%;height:min(82vh,760px);object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,245,236,.96) 0%,rgba(250,245,236,.86) 38%,rgba(250,245,236,.15) 72%,rgba(250,245,236,0) 100%)}
+@media(max-width:700px){.hero::after{background:linear-gradient(180deg,rgba(250,245,236,.82),rgba(250,245,236,.9))}}
 .hcopy{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:0 max(7vw,20px) 60px}
-.hcopy .k{font:700 clamp(15px,1.8vw,19px) "Noto Serif TC",serif;color:#f1c070;letter-spacing:.2em}
-.hcopy h1{font-size:clamp(46px,8.4vw,112px);font-weight:900;line-height:1.05;margin:.2em 0 .25em;text-shadow:0 4px 30px rgba(0,0,0,.35)}
-.hcopy h1 small{display:block;font-size:.42em;font-weight:700;margin-top:.25em}
+.hcopy .k{font:700 clamp(15px,1.8vw,19px) "Noto Serif TC",serif;color:var(--gold);letter-spacing:.2em}
+.hcopy h1{font-size:clamp(46px,8.4vw,112px);font-weight:900;line-height:1.05;margin:.2em 0 .25em;color:var(--red)}
+.hcopy h1 small{display:block;font-size:.42em;font-weight:700;margin-top:.25em;color:var(--ink)}
 .hcopy p{font-size:clamp(16px,1.6vw,19px);max-width:30em;margin:0}
-.hlogo{position:absolute;right:max(6vw,16px);bottom:80px;width:clamp(120px,16vw,220px);z-index:2;opacity:.95}
+.hlogo{display:none;position:absolute;right:max(6vw,16px);bottom:80px;width:clamp(120px,16vw,220px);z-index:2;opacity:.95}
 .wave{position:absolute;left:0;right:0;bottom:-1px;z-index:3;width:100%;height:clamp(40px,6vw,90px);color:var(--bg)}
 @media(max-width:600px){.hero video{height:78vh}.hlogo{display:none}}
 </style>
@@ -117,18 +117,18 @@ a{color:inherit}
 </section>
 
 <style>
-.more{background:var(--red);color:#fbeedb;position:relative}
+.more{background:var(--paper);color:var(--ink);position:relative;border-block:1px solid var(--line)}
 .more .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.big{font:900 clamp(96px,16vw,210px)/.9 "Noto Serif TC",serif;color:#f1c070;display:flex;align-items:flex-start}
+.big{font:900 clamp(96px,16vw,210px)/.9 "Noto Serif TC",serif;color:var(--red);display:flex;align-items:flex-start}
 .big span{font-size:.4em;margin-top:.15em}
-.more h2{font-size:clamp(30px,4vw,48px);margin:10px 0 18px}
-.more p{margin:0 0 14px;color:#f3dfc6}
+.more h2{font-size:clamp(30px,4vw,48px);margin:10px 0 18px;color:var(--red)}
+.more p{margin:0 0 14px;color:var(--ink)}
 .bar{margin-top:26px;display:grid;gap:12px}
 .bar div{display:grid;grid-template-columns:7.5em minmax(0,1fr);align-items:center;gap:12px;font-size:15px}
-.bar i{display:block;height:18px;border-radius:99px;background:#f1c070;width:0;transition:width 1.4s ease}
-.bar .base i{background:rgba(251,238,219,.35)}
-.bar small{font-size:13px;color:#e8c9a8}
-.more .ph{border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 10px rgba(241,192,112,.25),0 30px 60px rgba(0,0,0,.3)}
+.bar i{display:block;height:18px;border-radius:99px;background:var(--red);width:0;transition:width 1.4s ease}
+.bar .base i{background:var(--line)}
+.bar small{font-size:13px;color:var(--soft)}
+.more .ph{border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 10px var(--cream2),0 24px 50px rgba(90,40,20,.15)}
 .more .ph img{width:100%;height:100%;object-fit:cover}
 @media(max-width:760px){.more .wrap{grid-template-columns:minmax(0,1fr)}.more .ph{max-width:360px;margin:0 auto}}
 </style>
@@ -271,23 +271,23 @@ a{color:inherit}
 </section>
 
 <style>
-.join{background:var(--deep);color:#fbeedb}
-.join .ttl h2{color:#fbeedb}.join .ttl .en{color:#f1c070}
-.join .lead{text-align:center;max-width:34em;margin:-16px auto 40px;color:#f0d9bd}
+.join{background:var(--cream2);color:var(--ink)}
+.join .ttl h2{color:var(--red)}.join .ttl .en{color:var(--gold)}
+.join .lead{text-align:center;max-width:34em;margin:-16px auto 40px;color:var(--ink)}
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:980px;margin:0 auto}
-.plan{background:rgba(255,248,236,.07);border:1px solid rgba(241,192,112,.35);border-radius:26px;padding:28px}
-.plan h3{font-size:22px}
-.plan .fee{font:900 clamp(44px,6vw,62px)/1 "Noto Serif TC",serif;color:#f1c070;margin:14px 0 6px;white-space:nowrap}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:28px}
+.plan h3{font-size:22px;color:var(--red)}
+.plan .fee{font:900 clamp(44px,6vw,62px)/1 "Noto Serif TC",serif;color:var(--red);margin:14px 0 6px;white-space:nowrap}
 .plan .fee small{font-size:20px}
-.plan .tot{font-size:15px;color:#e8c9a8}
+.plan .tot{font-size:15px;color:var(--soft)}
 .plan ul{margin:18px 0 0;padding-left:1.2em;font-size:15.5px}
 .plan li{margin:4px 0}
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:980px;margin:28px auto 0}
-.why div{border-top:1px solid rgba(241,192,112,.4);padding-top:12px;font-size:15px}
-.why b{display:block;font-family:"Noto Serif TC",serif;color:#f1c070;font-size:17px}
+.why div{border-top:1px solid var(--gold);padding-top:12px;font-size:15px}
+.why b{display:block;font-family:"Noto Serif TC",serif;color:var(--red);font-size:17px}
 .contact{text-align:center;margin-top:44px}
-.contact a{display:inline-block;background:#f1c070;color:#4a070d;font-weight:700;text-decoration:none;padding:14px 30px;border-radius:99px;min-height:44px}
-.contact p{font-size:14px;color:#e8c9a8;margin:12px 0 0}
+.contact a{display:inline-block;background:var(--red);color:#fffaf1;font-weight:700;text-decoration:none;padding:14px 30px;border-radius:99px;min-height:44px}
+.contact p{font-size:14px;color:var(--soft);margin:12px 0 0}
 @media(max-width:760px){.plans,.why{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band join" id="join">
@@ -328,18 +328,20 @@ a{color:inherit}
 </section>
 
 <style>
-.ft{background:var(--red);color:#fbeedb;position:relative;padding:clamp(70px,8vw,110px) 0 28px;text-align:center}
-.ft .wave{top:-1px;bottom:auto;transform:scaleY(-1)}
-.ft img{width:170px;margin:0 auto 18px}
+.ft{background:var(--cream2);color:var(--ink);border-top:1px solid var(--line);position:relative;padding:clamp(70px,8vw,110px) 0 28px;text-align:center}
+.ft .wave{display:none}
+.ft img{width:96px;margin:0 auto 8px}
+.ft .nm{font:900 24px "Noto Serif TC",serif;color:var(--red);margin-bottom:6px}
 .ft nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin:12px 0 22px}
 .ft nav a{text-decoration:none;padding:8px 4px}
-.ft .three{font:700 18px "Noto Serif TC",serif;color:#f1c070;letter-spacing:.3em}
-.ft small{display:block;margin-top:26px;color:#e8c9a8;font-size:13px}
+.ft .three{font:700 18px "Noto Serif TC",serif;color:var(--gold);letter-spacing:.3em}
+.ft small{display:block;margin-top:26px;color:var(--soft);font-size:13px}
 </style>
 <footer class="ft">
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" style="color:var(--bg)"><path d="M0 50 C120 10 240 10 360 46 S600 86 720 50 960 10 1080 46 1320 86 1440 46 V90 H0Z" fill="currentColor"/></svg>
   <div class="wrap">
-    <img src="img/logo-cream.png" alt="小胖滿肉湯包">
+    <img src="img/mark-red.png" alt="">
+    <div class="nm">小胖滿肉湯包</div>
     <div class="three">滿肉・滿足・滿幸福</div>
     <nav><a href="#story">品牌故事</a><a href="#more">滿肉20%</a><a href="#rev">湯包革命2.0</a><a href="#menu">菜單</a><a href="#store">門市</a><a href="#join">加盟</a></nav>
     <div>彰化市華山路 168 號</div>
