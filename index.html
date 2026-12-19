@@ -49,22 +49,20 @@ a{color:inherit}
 .nav .cta:hover{background:var(--deep)}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;color:var(--red);font-size:26px;cursor:pointer}
 @media(max-width:860px){.burger{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:12px max(5vw,16px) 20px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.nav a{padding:14px 12px;font-size:17px}}
-.new{background:var(--cream2);color:var(--ink);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap}
-.new a{text-decoration:none;display:block}
-.tick{display:inline-flex;gap:48px;padding:10px 0;animation:tk 28s linear infinite;font-size:15px}
-.tick b{color:var(--red);font-weight:700;margin-right:8px}
-@keyframes tk{to{transform:translateX(-50%)}}
+.new{background:var(--cream2);color:var(--ink);border-bottom:1px solid var(--line);text-align:center}
+.new a{text-decoration:none;display:block;padding:9px 16px;font-size:15px;line-height:1.5}
+.new b{color:var(--red);font-weight:700;margin-right:8px}
 </style>
 <header class="hd">
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/mark-red.png" alt="">小胖滿肉湯包</a>
     <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false">☰</button>
     <nav class="nav" id="nav">
-      <a href="#story">品牌故事</a><a href="#more">滿肉20%</a><a href="#rev">湯包革命2.0</a><a href="#menu">菜單</a><a href="#store">門市</a><a class="cta" href="#join">加盟洽詢</a>
+      <a href="#rev">湯包革命2.0</a><a href="#join">輕資產加盟</a><a href="#story">品牌故事</a><a href="#menu">菜單</a><a href="#store">門市</a><a class="cta" href="#contact">加盟洽詢</a>
     </nav>
   </div>
 </header>
-<div class="new"><a href="#set"><div class="tick" id="tick"><span><b>NEW</b>百元經濟推薦　鮮肉湯包＋銷魂酸辣湯 100 元</span><span><b>滿肉</b>餡料增加 20%，一口爆汁</span><span><b>首創</b>門市自動湯包生產系統</span><span><b>加盟</b>攤車店型 19.8 萬起</span></div></a></div>
+<div class="new"><a href="#join"><b>湯包革命 2.0</b>半自動化生產・輕資產加盟，攤車店型 19.8 萬起 →</a></div>
 
 <style>
 .hero{position:relative;background:var(--bg);color:var(--ink);overflow:hidden}
@@ -76,6 +74,9 @@ a{color:inherit}
 .hcopy h1{font-size:clamp(46px,8.4vw,112px);font-weight:900;line-height:1.05;margin:.2em 0 .25em;color:var(--red)}
 .hcopy h1 small{display:block;font-size:.42em;font-weight:700;margin-top:.25em;color:var(--ink)}
 .hcopy p{font-size:clamp(16px,1.6vw,19px);max-width:30em;margin:0}
+.hbtn{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hbtn a{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:99px;font-weight:700;text-decoration:none;background:var(--red);color:#fffaf1}
+.hbtn a+a{background:transparent;color:var(--red);border:2px solid var(--red)}
 .hlogo{display:none;position:absolute;right:max(6vw,16px);bottom:80px;width:clamp(120px,16vw,220px);z-index:2;opacity:.95}
 .wave{position:absolute;left:0;right:0;bottom:-1px;z-index:3;width:100%;height:clamp(40px,6vw,90px);color:var(--bg)}
 @media(max-width:600px){.hero video{height:78vh}.hlogo{display:none}}
@@ -83,69 +84,13 @@ a{color:inherit}
 <section class="hero" id="top">
   <video src="video/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline aria-label="剛蒸好的小胖湯包"></video>
   <div class="hcopy">
-    <span class="k">皮薄餡多・古早美味</span>
-    <h1>滿肉，<br>才叫湯包。<small>餡料增加 20%，一口就知道</small></h1>
-    <p>彰化在地的小胖滿肉湯包，由 50 年老師傅掌握配方，再用自動化生產讓每一顆都一樣飽滿。</p>
+    <span class="k">全台首創・門市半自動化湯包生產</span>
+    <h1>湯包革命 2.0<small>半自動化生產，降本又增效</small></h1>
+    <p>老師傅 50 年的湯包配方，交給半自動化設備精準重現。人力精簡、新手好上手，用輕資產開一間湯包店。</p>
+    <div class="hbtn"><a href="#rev">看湯包革命 2.0</a><a href="#join">輕資產加盟方案</a></div>
   </div>
   <img class="hlogo" src="img/logo-cream.png" alt="小胖滿肉湯包 標誌">
   <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C120 10 240 10 360 46 S600 86 720 50 960 10 1080 46 1320 86 1440 46 V90 H0Z" fill="currentColor"/></svg>
-</section>
-
-<style>
-.msg{text-align:center}
-.msg .mk{display:flex;justify-content:center;gap:14px;color:var(--gold);margin-bottom:22px}
-.msg .mk svg{width:26px;height:26px}
-.msg h2{font-size:clamp(30px,4.4vw,50px);color:var(--red);font-weight:900}
-.msg p{max-width:36em;margin:28px auto 0;font-size:17px;color:var(--ink)}
-.lines{margin-top:clamp(48px,6vw,80px);display:grid;gap:18px;justify-items:center}
-.lines p{font:700 clamp(19px,2.4vw,26px) "Noto Serif TC",serif;margin:0;color:var(--ink)}
-.lines svg{width:30px;height:30px;color:var(--red)}
-</style>
-<section class="band msg" id="story">
-  <div class="wrap">
-    <div class="mk rv"><svg><use href="#m-steam"/></svg><svg><use href="#m-pleat"/></svg><svg><use href="#m-steam"/></svg></div>
-    <h2 class="rv">把 50 年的湯包手藝，<br>變成能傳承的味道。</h2>
-    <p class="rv">2024 年底，羅貴淇與王鍞棋認識了一位在小籠包、湯包與中餐領域深耕四、五十年的老師傅。師傅希望在退休前把這身技藝傳下去，也想為台灣的湯包產業做點推進。三人一拍即合，在彰化開了第一間小胖湯包。</p>
-    <div class="lines">
-      <p class="rv">餡料多兩成，咬下去是滿滿的肉。</p>
-      <svg class="rv"><use href="#m-pleat"/></svg>
-      <p class="rv">皮薄而有勁，每一摺都不偷工。</p>
-      <svg class="rv"><use href="#m-pleat"/></svg>
-      <p class="rv">肉燥、赤肉羹、酸辣湯，都是古早的那個味。</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.more{background:var(--paper);color:var(--ink);position:relative;border-block:1px solid var(--line)}
-.more .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.big{font:900 clamp(96px,16vw,210px)/.9 "Noto Serif TC",serif;color:var(--red);display:flex;align-items:flex-start}
-.big span{font-size:.4em;margin-top:.15em}
-.more h2{font-size:clamp(30px,4vw,48px);margin:10px 0 18px;color:var(--red)}
-.more p{margin:0 0 14px;color:var(--ink)}
-.bar{margin-top:26px;display:grid;gap:12px}
-.bar div{display:grid;grid-template-columns:7.5em minmax(0,1fr);align-items:center;gap:12px;font-size:15px}
-.bar i{display:block;height:18px;border-radius:99px;background:var(--red);width:0;transition:width 1.4s ease}
-.bar .base i{background:var(--line)}
-.bar small{font-size:13px;color:var(--soft)}
-.more .ph{border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 10px var(--cream2),0 24px 50px rgba(90,40,20,.15)}
-.more .ph img{width:100%;height:100%;object-fit:cover}
-@media(max-width:760px){.more .wrap{grid-template-columns:minmax(0,1fr)}.more .ph{max-width:360px;margin:0 auto}}
-</style>
-<section class="band more" id="more">
-  <div class="wrap">
-    <div class="rv">
-      <div class="big">20<span>%</span></div>
-      <h2>滿肉，餡料增加 20%</h2>
-      <p>「小胖」不只是名字，也是我們對餡料的態度。每一顆湯包的肉餡比原本的配方再多 20%，湯汁更足、口感更扎實，一籠就吃得飽。</p>
-      <p>多出來的肉，靠的不是手感，而是設備定量：每一顆的大小和餡量都一樣。</p>
-      <div class="bar" id="bar">
-        <div class="base"><small>原本餡量</small><i data-w="76"></i></div>
-        <div><small>小胖滿肉</small><i data-w="91.2"></i></div>
-      </div>
-    </div>
-    <div class="ph rv"><img src="img/xlb.jpg" alt="一籠七顆小胖湯包" loading="lazy"></div>
-  </div>
 </section>
 
 <style>
@@ -162,6 +107,14 @@ a{color:inherit}
 .pain h3{font-size:20px;margin:12px 0 4px;color:var(--red)}
 .pain .old{font-size:14px;color:var(--soft);text-decoration:line-through;text-decoration-color:var(--gold)}
 .pain p{margin:8px 0 0;font-size:15.5px}
+.eh{font-size:clamp(24px,3vw,34px);color:var(--red);text-align:center;margin:clamp(44px,5vw,64px) 0 22px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.stats div{background:var(--cream2);border-radius:22px;padding:24px 22px;text-align:center}
+.stats b{display:block;font:900 clamp(40px,5vw,58px)/1.05 "Noto Serif TC",serif;color:var(--red);white-space:nowrap}
+.stats b small{font-size:.4em}
+.stats span{display:block;margin-top:8px;font-weight:700}
+.stats em{font-style:normal;font-weight:400;font-size:14px;color:var(--soft)}
+@media(max-width:700px){.stats{grid-template-columns:minmax(0,1fr)}}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
 .duo .vid{border-radius:22px}.duo video{aspect-ratio:4/3}
 @media(max-width:960px){.pains{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -172,9 +125,15 @@ a{color:inherit}
     <div class="head rv">
       <span class="k">REVOLUTION 2.0</span>
       <h2>湯包革命 2.0</h2>
-      <p>全台首創「門市自動湯包生產系統」。小籠包機連續成形、蒸包機穩定出餐，老師傅的配方交給設備精準重現，新手短期就能上手。</p>
+      <p>全台首創門市「半自動化湯包生產設備」。小籠包機連續成形、蒸包機穩定出餐，老師傅的配方交給設備精準重現，降低人力與技術門檻，讓湯包店好複製、好經營。</p>
     </div>
-    <div class="vid rv"><video src="video/machine.mp4" poster="img/machine-poster.jpg" autoplay muted loop playsinline aria-label="門市小籠包機連續生產湯包"></video><span class="tag">門市現場・自動成形</span></div>
+    <div class="vid rv"><video src="video/machine.mp4" poster="img/machine-poster.jpg" autoplay muted loop playsinline aria-label="門市小籠包機連續生產湯包"></video><span class="tag">門市現場・半自動成形</span></div>
+    <h3 class="eh rv">降本增效：把開湯包店最難的事交給設備</h3>
+    <div class="stats rv">
+      <div><b>3<small> 人</small></b><span>高峰期人力配置<br><em>月營業額 60 萬以上門市</em></span></div>
+      <div><b>短期<small> 上手</small></b><span>取代 3 個月師徒制<br><em>技術不會跟著人走</em></span></div>
+      <div><b>19.8<small> 萬起</small></b><span>攤車店型加盟金<br><em>完成到開店約 58.8 萬</em></span></div>
+    </div>
     <div class="pains">
       <div class="pain rv"><svg><use href="#m-pleat"/></svg><h3>不怕缺工</h3><div class="old">包湯包要師徒學 3 個月</div><p>設備取代純手工包製，新人短期上手，技術不會跟著人走。</p></div>
       <div class="pain rv"><svg><use href="#m-ring"/></svg><h3>人力精簡</h3><div class="old">純手工仰賴大量人力</div><p>系統化營運＋設備導入，月營業額 60 萬以上，高峰期以 3 人計算。</p></div>
@@ -184,6 +143,76 @@ a{color:inherit}
     <div class="duo">
       <div class="vid rv"><video src="video/steam.mp4" muted loop playsinline autoplay aria-label="蒸籠冒著熱氣"></video><span class="tag">蒸包機出餐</span></div>
       <div class="vid rv"><video src="video/soup.mp4" muted loop playsinline autoplay aria-label="盛裝銷魂酸辣湯"></video><span class="tag">現場盛湯</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.join{background:var(--cream2);color:var(--ink)}
+.join .ttl h2{color:var(--red)}.join .ttl .en{color:var(--gold)}
+.join .lead{text-align:center;max-width:34em;margin:-16px auto 40px;color:var(--ink)}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:980px;margin:0 auto}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:28px}
+.plan h3{font-size:22px;color:var(--red)}
+.plan .fee{font:900 clamp(44px,6vw,62px)/1 "Noto Serif TC",serif;color:var(--red);margin:14px 0 6px;white-space:nowrap}
+.plan .fee small{font-size:20px}
+.plan .tot{font-size:15px;color:var(--soft)}
+.plan ul{margin:18px 0 0;padding-left:1.2em;font-size:15.5px}
+.plan li{margin:4px 0}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:980px;margin:28px auto 0}
+.why div{border-top:1px solid var(--gold);padding-top:12px;font-size:15px}
+.why b{display:block;font-family:"Noto Serif TC",serif;color:var(--red);font-size:17px}
+.contact{text-align:center;margin-top:44px}
+.contact a{display:inline-block;background:var(--red);color:#fffaf1;font-weight:700;text-decoration:none;padding:14px 30px;border-radius:99px;min-height:44px}
+.contact p{font-size:14px;color:var(--soft);margin:12px 0 0}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.plans,.why{grid-template-columns:minmax(0,1fr)}}
+.contact .cb{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.contact a.fb{background:transparent;color:var(--red);border:2px solid var(--red)}
+.contact .lid{font-size:16px;color:var(--ink);margin-top:16px}
+.contact .lid b{color:var(--red)}
+</style>
+<section class="band join" id="join">
+  <div class="wrap">
+    <div class="ttl rv"><div class="en">LIGHT-ASSET FRANCHISE</div><h2>輕資產加盟專案</h2></div>
+    <p class="lead rv">不必大店面，也不必養一群老師傅。半自動化設備加上系統化營運，攤車店型加盟金 19.8 萬起；想要內用座位，也有完整店型可選。</p>
+    <div class="plans">
+      <div class="plan rv"><h3>方案一｜完整店型</h3><div class="fee">28.8<small> 萬</small></div><div class="tot">完成到開店約 78.8 萬</div>
+        <ul><li>基礎技術轉移、進階技術轉移、品牌授權</li><li>品牌招牌＋開放式吧台＋內用座位，適合街邊店面</li><li>不含設備、裝修、軟體、大電、冷氣、POS</li></ul></div>
+      <div class="plan rv"><h3>方案二｜攤車店型</h3><div class="fee">19.8<small> 萬</small></div><div class="tot">完成到開店約 58.8 萬</div>
+        <ul><li>基礎技術轉移、品牌授權</li><li>可移動攤車、外帶為主，適合市場、騎樓、夜市</li><li>小籠包生產機為選購；不含設備、攤車、軟體、POS</li></ul></div>
+    </div>
+    <div class="why">
+      <div class="rv"><b>半自動化設備</b>新手短期上手，高峰期 3 人就能營運。</div>
+      <div class="rv"><b>老師傅技術背書</b>50 年湯包與中餐經驗，配方與手法完整轉移。</div>
+      <div class="rv"><b>精簡菜單</b>主力湯包，搭配肉燥、赤肉羹、酸辣湯，備料單純。</div>
+      <div class="rv"><b>多品牌營運團隊</b>經營過鬆餅、飲料、便當等門市，並有泰國展店經驗。</div>
+    </div>
+    <div class="contact rv" id="contact"><div class="cb"><a href="https://lin.ee/rNlwXDg" target="_blank" rel="noopener">加盟洽詢｜LINE 官方帳號</a><a class="fb" href="https://www.facebook.com/share/18zQomyTVi/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook 粉絲專頁</a></div><p class="lid">LINE ID：<b>astinwang</b>（王先生）</p></div>
+  </div>
+</section>
+
+<style>
+.msg{text-align:center}
+.msg .mk{display:flex;justify-content:center;gap:14px;color:var(--gold);margin-bottom:22px}
+.msg .mk svg{width:26px;height:26px}
+.msg h2{font-size:clamp(30px,4.4vw,50px);color:var(--red);font-weight:900}
+.msg p{max-width:36em;margin:28px auto 0;font-size:17px;color:var(--ink)}
+.lines{margin-top:clamp(48px,6vw,80px);display:grid;gap:18px;justify-items:center}
+.lines p{font:700 clamp(19px,2.4vw,26px) "Noto Serif TC",serif;margin:0;color:var(--ink)}
+.lines svg{width:30px;height:30px;color:var(--red)}
+</style>
+<section class="band msg" id="story">
+  <div class="wrap">
+    <div class="mk rv"><svg><use href="#m-steam"/></svg><svg><use href="#m-pleat"/></svg><svg><use href="#m-steam"/></svg></div>
+    <h2 class="rv">把 50 年的湯包手藝，<br>變成能傳承的味道。</h2>
+    <p class="rv">經營餐飲十餘年的兩位創始人，因為非常喜歡湯包／小籠包這道台灣佳餚，決定將台灣美味傳承並帶到國外（目前已在泰國發展湯包品牌）。因此認識了在餐飲與湯包界深耕四、五十年的老師傅。老師傅有感於人力與人才的問題，希望將手藝與所學得到傳承，三人一拍即合，共同創立了新型態的湯包事業。</p>
+    <div class="lines">
+      <p class="rv">餡料多兩成，咬下去是滿滿的肉。</p>
+      <svg class="rv"><use href="#m-pleat"/></svg>
+      <p class="rv">皮Q扎實，鮮美湯汁牢牢鎖住，口口滿足。</p>
+      <svg class="rv"><use href="#m-pleat"/></svg>
+      <p class="rv">肉燥、赤肉羹、酸辣湯，都是古早的那個味。</p>
     </div>
   </div>
 </section>
@@ -271,45 +300,6 @@ a{color:inherit}
 </section>
 
 <style>
-.join{background:var(--cream2);color:var(--ink)}
-.join .ttl h2{color:var(--red)}.join .ttl .en{color:var(--gold)}
-.join .lead{text-align:center;max-width:34em;margin:-16px auto 40px;color:var(--ink)}
-.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:980px;margin:0 auto}
-.plan{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:28px}
-.plan h3{font-size:22px;color:var(--red)}
-.plan .fee{font:900 clamp(44px,6vw,62px)/1 "Noto Serif TC",serif;color:var(--red);margin:14px 0 6px;white-space:nowrap}
-.plan .fee small{font-size:20px}
-.plan .tot{font-size:15px;color:var(--soft)}
-.plan ul{margin:18px 0 0;padding-left:1.2em;font-size:15.5px}
-.plan li{margin:4px 0}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:980px;margin:28px auto 0}
-.why div{border-top:1px solid var(--gold);padding-top:12px;font-size:15px}
-.why b{display:block;font-family:"Noto Serif TC",serif;color:var(--red);font-size:17px}
-.contact{text-align:center;margin-top:44px}
-.contact a{display:inline-block;background:var(--red);color:#fffaf1;font-weight:700;text-decoration:none;padding:14px 30px;border-radius:99px;min-height:44px}
-.contact p{font-size:14px;color:var(--soft);margin:12px 0 0}
-@media(max-width:760px){.plans,.why{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band join" id="join">
-  <div class="wrap">
-    <div class="ttl rv"><div class="en">FRANCHISE</div><h2>一起開一間小胖湯包</h2></div>
-    <p class="lead rv">全台首創自動化湯包店模型。加盟金 19.8–28.8 萬，攤車到完整店兩種規格，依預算與場地彈性選擇。</p>
-    <div class="plans">
-      <div class="plan rv"><h3>方案一｜完整店型</h3><div class="fee">28.8<small> 萬</small></div><div class="tot">完成到開店約 78.8 萬</div>
-        <ul><li>基礎技術轉移、進階技術轉移、品牌授權</li><li>品牌招牌＋開放式吧台＋內用座位，適合街邊店面</li><li>不含設備、裝修、軟體、大電、冷氣、POS</li></ul></div>
-      <div class="plan rv"><h3>方案二｜攤車店型</h3><div class="fee">19.8<small> 萬</small></div><div class="tot">完成到開店約 58.8 萬</div>
-        <ul><li>基礎技術轉移、品牌授權</li><li>可移動攤車、外帶為主，適合市場、騎樓、夜市</li><li>小籠包生產機為選購；不含設備、攤車、軟體、POS</li></ul></div>
-    </div>
-    <div class="why">
-      <div class="rv"><b>老師傅技術背書</b>50 年湯包與中餐經驗，配方與手法完整轉移。</div>
-      <div class="rv"><b>精簡菜單</b>主力湯包，搭配肉燥、赤肉羹、酸辣湯，備料單純。</div>
-      <div class="rv"><b>多品牌營運團隊</b>經營過鬆餅、飲料、便當等門市，並有泰國展店經驗。</div>
-    </div>
-    <div class="contact rv"><a href="#join">加盟洽詢｜LINE 官方帳號</a><p>聯絡電話與 LINE ID 待填入（範例按鈕）</p></div>
-  </div>
-</section>
-
-<style>
 .links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .lk{position:relative;display:block;text-decoration:none;text-align:center;padding:44px 20px;border-radius:26px;background:var(--paper);border:1px solid var(--line);transition:transform .3s}
 .lk:hover{transform:translateY(-4px)}
@@ -321,9 +311,9 @@ a{color:inherit}
 </style>
 <section class="band" style="padding-top:clamp(56px,8vw,100px)">
   <div class="wrap links">
-    <a class="lk rv" href="#story"><div class="ms"></div><h3>品牌故事</h3><span>老師傅與小胖的開始</span></a>
-    <a class="lk rv" href="#rev"><div class="ms"></div><h3>湯包革命 2.0</h3><span>門市自動湯包生產系統</span></a>
-    <a class="lk rv" href="#join"><div class="ms"></div><h3>加盟資訊</h3><span>攤車 19.8 萬・完整店 28.8 萬</span></a>
+    <a class="lk rv" href="#rev"><div class="ms"></div><h3>湯包革命 2.0</h3><span>門市半自動化湯包生產設備</span></a>
+    <a class="lk rv" href="#join"><div class="ms"></div><h3>輕資產加盟</h3><span>攤車 19.8 萬・完整店 28.8 萬</span></a>
+    <a class="lk rv" href="https://lin.ee/rNlwXDg" target="_blank" rel="noopener"><div class="ms"></div><h3>加盟洽詢</h3><span>LINE ID：astinwang（王先生）</span></a>
   </div>
 </section>
 
@@ -343,7 +333,7 @@ a{color:inherit}
     <img src="img/mark-red.png" alt="">
     <div class="nm">小胖滿肉湯包</div>
     <div class="three">滿肉・滿足・滿幸福</div>
-    <nav><a href="#story">品牌故事</a><a href="#more">滿肉20%</a><a href="#rev">湯包革命2.0</a><a href="#menu">菜單</a><a href="#store">門市</a><a href="#join">加盟</a></nav>
+    <nav><a href="#rev">湯包革命2.0</a><a href="#join">輕資產加盟</a><a href="#story">品牌故事</a><a href="#menu">菜單</a><a href="#store">門市</a><a href="https://lin.ee/rNlwXDg" target="_blank" rel="noopener">LINE 官方帳號</a><a href="https://www.facebook.com/share/18zQomyTVi/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook 粉專</a></nav>
     <div>彰化市華山路 168 號</div>
     <small>© 2026 小胖滿肉湯包</small>
   </div>
@@ -363,8 +353,6 @@ document.getElementById('sets').innerHTML=sets.map(([a,b,c,o])=>`<div class="st 
 // decorative marks around link blocks
 const ids=['m-dot','m-ring','m-star','m-steam','m-pleat','m-chop'];
 document.querySelectorAll('.lk .ms').forEach((el,j)=>{let h='';const pos=[[8,12],[22,6],[78,8],[90,18],[6,78],[18,90],[84,86],[94,70]];pos.forEach(([x,y],i)=>{h+=`<svg style="left:calc(${x}% - 9px);top:calc(${y}% - 9px)"><use href="#${ids[(i+j)%ids.length]}"/></svg>`});el.innerHTML=h});
-// ticker duplicate for seamless loop
-const t=document.getElementById('tick');t.innerHTML+=t.innerHTML;
 // burger
 const b=document.getElementById('burger'),nv=document.getElementById('nav');
 b.addEventListener('click',()=>{const o=nv.classList.toggle('open');b.setAttribute('aria-expanded',o)});
@@ -372,8 +360,6 @@ nv.addEventListener('click',e=>{if(e.target.tagName==='A'){nv.classList.remove('
 // reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const bo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('i').forEach(i=>i.style.width=i.dataset.w+'%');bo.disconnect()}}),{threshold:.4});
-bo.observe(document.getElementById('bar'));
 }
 </script>
 </body>
