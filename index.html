@@ -347,14 +347,21 @@ a{color:inherit}
 .music.on .eq i:nth-child(2){animation-delay:.25s}.music.on .eq i:nth-child(3){animation-delay:.5s}
 @keyframes eq{0%,100%{height:4px}50%{height:16px}}
 </style>
-<audio id="bgm" src="audio/oldtaiwan.mp3" loop preload="none"></audio>
+<audio id="bgm" src="audio/oldtaiwan.mp3" loop preload="auto"></audio>
 <button class="music" id="music" type="button" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="mlabel">播放老台灣音樂</span></button>
 <script>
 {
 const au=document.getElementById('bgm'),mb=document.getElementById('music'),ml=document.getElementById('mlabel');
 au.volume=.45;
 const setM=on=>{mb.classList.toggle('on',on);mb.setAttribute('aria-pressed',on);ml.textContent=on?'音樂播放中':'播放老台灣音樂'};
-mb.addEventListener('click',()=>{if(au.paused){au.play().then(()=>setM(true)).catch(()=>setM(false))}else{au.pause();setM(false)}});
+const OFF='xp-bgm-off',off=()=>localStorage.getItem(OFF)==='1';
+const tryPlay=()=>au.play().then(()=>{setM(true);return true}).catch(()=>{setM(false);return false});
+mb.addEventListener('click',()=>{if(au.paused){localStorage.removeItem(OFF);tryPlay()}else{au.pause();localStorage.setItem(OFF,'1');setM(false)}});
+// autoplay on arrival; if the browser blocks sound, start on the visitor's first tap, click or key press
+const kick=e=>{if(mb.contains(e.target))return;unhook();if(au.paused&&!off())tryPlay()};
+const evs=['pointerdown','touchend','keydown'];
+const unhook=()=>evs.forEach(ev=>document.removeEventListener(ev,kick,true));
+if(!off()){tryPlay().then(ok=>{if(!ok)evs.forEach(ev=>document.addEventListener(ev,kick,true))})}else au.removeAttribute('autoplay');
 }
 {
 const menu=[
