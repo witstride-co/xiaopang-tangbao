@@ -385,23 +385,48 @@ a{color:inherit}
 <div class="new"><a href="#join"><b>湯包革命 2.0</b>半自動化生產・輕資產加盟，攤車店型 19.8 萬起 →</a></div>
 
 <style>
-.hls{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
-.hl{flex:1 1 280px;max-width:360px}
-.hl{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px 20px}
-.hl .no{font:900 28px "Noto Serif TC",serif;color:var(--gold)}
-.hl h3{font-size:19px;color:var(--red);margin:6px 0 6px}
+/* opening: a steamer seen from above, slogan set vertically like an old shop sign */
+.open{padding:clamp(28px,5vw,64px) 0 clamp(48px,7vw,96px)}
+.open .top{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;justify-content:center;gap:clamp(24px,5vw,72px);max-width:980px;margin:0 auto}
+.open h2{writing-mode:vertical-rl;text-orientation:upright;font:900 clamp(40px,5.4vw,68px)/1.25 "Noto Serif TC",serif;color:var(--red);letter-spacing:.12em;margin:0;justify-self:end}
+.open h2 span{display:block}
+.open h2 span+span{margin-top:1.6em;color:var(--ink)}
+.steamer{position:relative;width:min(520px,100%);aspect-ratio:1;border-radius:50%;padding:clamp(10px,1.6vw,18px);background:repeating-radial-gradient(circle,#c99a5b 0 3px,#b9874a 3px 6px);box-shadow:0 30px 60px rgba(90,40,10,.22),inset 0 0 0 3px #8a5d2a}
+.steamer video{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;box-shadow:inset 0 0 0 2px #8a5d2a}
+.hls{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:18px;margin-top:clamp(40px,6vw,72px)}
+.hl{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.hl img,.hl video{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.hl .tx{padding:16px 18px 20px}
+.hl h3{font-size:19px;color:var(--red);margin:0 0 6px}
 .hl h3 small{display:block;font-size:.8em;color:var(--ink);margin-top:2px}
-.hl p{margin:0;font-size:15.5px}
+.hl p{margin:0;font-size:15px}
+.hl.big{grid-row:span 2}
+.hl.big img{aspect-ratio:auto;height:0;flex:1 1 auto;min-height:300px}
+.hl.big h3{font-size:24px}
+@media(max-width:900px){.hls{grid-template-columns:1fr 1fr}.hl.big{grid-column:1/-1;grid-row:auto}.hl.big img{aspect-ratio:16/10;height:auto;flex:none;min-height:0}}
+@media(max-width:640px){
+ .open .top{grid-template-columns:minmax(0,1fr);justify-items:center}
+ .open h2{writing-mode:horizontal-tb;text-align:center;justify-self:center;font-size:clamp(30px,8.6vw,40px);letter-spacing:.04em;order:2}
+ .open h2 span+span{margin-top:.1em}
+ .steamer{width:min(86vw,420px)}
+ .hls{grid-template-columns:minmax(0,1fr);gap:12px}
+ .hl:not(.big){flex-direction:row}
+ .hl:not(.big) img,.hl:not(.big) video{width:38%;height:auto;aspect-ratio:1;flex:none;align-self:center}
+ .hl:not(.big) .tx{padding:12px 14px}
+}
 </style>
-<section class="band" id="highlights">
+<section class="band open" id="highlights">
   <div class="wrap">
-    <div class="ttl rv"><div class="en">小胖滿肉湯包</div><h2>一籠老味道，顆顆新滿足</h2></div>
+    <div class="top">
+      <h2 class="rv"><span>一籠老味道，</span><span>顆顆新滿足</span></h2>
+      <div class="steamer rv"><video src="video/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline aria-label="剛蒸好的小胖湯包"></video></div>
+    </div>
     <div class="hls">
-      <div class="hl rv"><span class="no">01</span><h3>黃金肉湯比<small>更飽足</small></h3><p>每一口都更有飽足感，搭配新鮮蔥，鮮甜滿足。</p></div>
-      <div class="hl rv"><span class="no">02</span><h3>標準化生產<small>品質穩定</small></h3><p>半自動化設備定量成形，每一顆品質穩定、衛生可靠。</p></div>
-      <div class="hl rv"><span class="no">03</span><h3>古早味 × 創新</h3><p>創新口味與技術，仍保留古早味的靈魂。</p></div>
-      <div class="hl rv"><span class="no">04</span><h3>百元有找<small>銅板價無負擔</small></h3><p>鮮肉湯包 5 顆 60 元，套餐百元有找，天天吃也無負擔。</p></div>
-      <div class="hl rv"><span class="no">05</span><h3>傳承與發揚</h3><p>延續老師傅的老技法，從台灣到泰國門市，把湯包手藝發揚傳承。</p></div>
+      <div class="hl big rv"><img src="img/xlb.jpg" alt="一籠剛蒸好的鮮肉湯包" width="1400" height="1024"><div class="tx"><h3>黃金肉湯比<small>更飽足</small></h3><p>每一口都更有飽足感，搭配新鮮蔥，鮮甜滿足。</p></div></div>
+      <div class="hl rv"><video src="video/machine.mp4" poster="img/machine-poster.jpg" autoplay muted loop playsinline aria-label="門市小籠包機定量成形"></video><div class="tx"><h3>標準化生產<small>品質穩定</small></h3><p>半自動化設備定量成形，每一顆品質穩定、衛生可靠。</p></div></div>
+      <div class="hl rv"><img src="img/rice.jpg" alt="古早味肉燥飯" loading="lazy" width="1400" height="1024"><div class="tx"><h3>古早味 × 創新</h3><p>創新口味與技術，仍保留古早味的靈魂。</p></div></div>
+      <div class="hl rv"><img src="img/all.jpg" alt="湯包、肉燥飯、赤肉羹、酸辣湯一桌" loading="lazy" width="1400" height="1024"><div class="tx"><h3>百元有找<small>銅板價無負擔</small></h3><p>鮮肉湯包 5 顆 60 元，套餐百元有找，天天吃也無負擔。</p></div></div>
+      <div class="hl rv"><img src="img/stall.jpg" alt="小胖滿肉小籠包門市與師傅" loading="lazy" width="787" height="1400" style="object-position:50% 30%"><div class="tx"><h3>傳承與發揚</h3><p>延續老師傅的老技法，從台灣到泰國門市，把湯包手藝發揚傳承。</p></div></div>
     </div>
   </div>
 </section>
@@ -732,21 +757,32 @@ a{color:inherit}
 .music.on .eq i:nth-child(2){animation-delay:.25s}.music.on .eq i:nth-child(3){animation-delay:.5s}
 @keyframes eq{0%,100%{height:4px}50%{height:16px}}
 </style>
-<audio id="bgm" src="audio/oldtaiwan-v2.mp3" loop preload="auto"></audio>
 <button class="music" id="music" type="button" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="mlabel">播放老台灣音樂</span></button>
 <script>
 {
-const au=document.getElementById('bgm'),mb=document.getElementById('music'),ml=document.getElementById('mlabel');
-au.volume=.45;
+// background music: decoded once into memory and looped by Web Audio, so it never stalls on the network
+const mb=document.getElementById('music'),ml=document.getElementById('mlabel');
 const setM=on=>{mb.classList.toggle('on',on);mb.setAttribute('aria-pressed',on);ml.textContent=on?'音樂播放中':'播放老台灣音樂'};
-const OFF='xp-bgm-off',off=()=>localStorage.getItem(OFF)==='1';
-const tryPlay=()=>au.play().then(()=>{setM(true);return true}).catch(()=>{setM(false);return false});
-mb.addEventListener('click',()=>{if(au.paused){localStorage.removeItem(OFF);tryPlay()}else{au.pause();localStorage.setItem(OFF,'1');setM(false)}});
-// autoplay on arrival; if the browser blocks sound, start on the visitor's first tap, click or key press
-const kick=e=>{if(mb.contains(e.target))return;unhook();if(au.paused&&!off())tryPlay()};
+const OFF='xp-bgm-off';let userOff=localStorage.getItem(OFF)==='1';
+const AC=window.AudioContext||window.webkitAudioContext;
+let ctx,gain,src,buf,loading,armed=false;
+const ensure=()=>{if(ctx)return;ctx=new AC();gain=ctx.createGain();gain.gain.value=.45;gain.connect(ctx.destination);
+  ctx.onstatechange=()=>{const on=ctx.state==='running'&&!!src;setM(on);if(!on&&!userOff)arm()}};
+const load=()=>loading||(loading=fetch('audio/oldtaiwan-v2.mp3').then(r=>r.arrayBuffer()).then(ab=>new Promise((ok,no)=>ctx.decodeAudioData(ab,ok,no))).then(b=>buf=b));
+const wait=(p,ms)=>Promise.race([p.catch(()=>{}),new Promise(r=>setTimeout(r,ms))]);
+async function play(){ensure();try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+  const r=ctx.resume();await load();
+  if(!src){src=ctx.createBufferSource();src.buffer=buf;src.loop=true;src.connect(gain);src.start()}
+  await wait(r,400);const on=ctx.state==='running';setM(on);return on}
 const evs=['pointerdown','touchend','keydown'];
-const unhook=()=>evs.forEach(ev=>document.removeEventListener(ev,kick,true));
-if(!off()){tryPlay().then(ok=>{if(!ok)evs.forEach(ev=>document.addEventListener(ev,kick,true))})}else au.removeAttribute('autoplay');
+const kick=e=>{if(mb.contains(e.target))return;unhook();if(!userOff)play().then(ok=>{if(!ok)arm()})};
+const unhook=()=>{armed=false;evs.forEach(ev=>document.removeEventListener(ev,kick,true))};
+const arm=()=>{if(armed)return;armed=true;evs.forEach(ev=>document.addEventListener(ev,kick,true))};
+mb.addEventListener('click',()=>{if(ctx&&ctx.state==='running'&&src){userOff=true;localStorage.setItem(OFF,'1');ctx.suspend();setM(false)}else{userOff=false;localStorage.removeItem(OFF);unhook();play()}});
+// coming back to the tab, or after a phone call or another app took the audio: pick the music up again
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&ctx&&!userOff&&ctx.state!=='running')wait(ctx.resume(),400).then(()=>{if(ctx.state!=='running')arm()})});
+// try to start on arrival; if the browser blocks sound, start on the visitor's first tap, click or key press
+if(AC&&!userOff){play().then(ok=>{if(!ok)arm()})}
 }
 {
 // decorative marks around link blocks
